@@ -8,7 +8,7 @@ from packagediscovery.packages import *  # noqa: F403
 from packagediscovery.setuptools import *  # noqa: F403
 
 __email__ = "yuk.hik.future@gmail.com"
-__version__ = "0.3.0"
+__version__ = "0.4.0"
 
 __all__ = []
 __all__ += packages.__all__  # type:ignore[name-defined] # noqa: F405 pylint: disable=undefined-variable
